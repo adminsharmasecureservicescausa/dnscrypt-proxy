@@ -1,6 +1,6 @@
 module github.com/DNSCrypt/dnscrypt-proxy
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/BurntSushi/toml v0.3.1
@@ -19,9 +19,9 @@ require (
 	github.com/kardianos/service v1.2.0
 	github.com/miekg/dns v1.1.40
 	github.com/powerman/check v1.3.1
-	golang.org/x/crypto v0.1.0
-	golang.org/x/net v0.1.0
-	golang.org/x/sys v0.1.0
+	golang.org/x/crypto v0.52.0
+	golang.org/x/net v0.54.0
+	golang.org/x/sys v0.45.0
 	gopkg.in/natefinch/lumberjack.v2 v2.0.0
 )
 
@@ -34,7 +34,7 @@ require (
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/smartystreets/goconvey v1.6.4 // indirect
-	golang.org/x/text v0.4.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	google.golang.org/genproto v0.0.0-20200526211855-cb27e3aa2013 // indirect
 	google.golang.org/grpc v1.27.0 // indirect
 	google.golang.org/protobuf v1.25.0 // indirect
